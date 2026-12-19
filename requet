@@ -1,0 +1,11 @@
+react
+react-dom
+typescript
+vite
+@vitejs/plugin-react
+lucide-react
+konva
+react-konva
+@sqlite.org/sqlite-wasm
+html-to-image
+clsx

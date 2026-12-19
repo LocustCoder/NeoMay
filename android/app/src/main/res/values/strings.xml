@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeoMay</string>
+    <string name="home_title">NeoMay</string>
+    <string name="home_subtitle">Проектируйте интерфейсы прямо на телефоне</string>
+    <string name="new_project">Новый проект</string>
+    <string name="projects_empty_title">Пока нет проектов</string>
+    <string name="projects_empty_body">Создайте первый проект и начните собирать интерфейс.</string>
+    <string name="project_name">Название проекта</string>
+    <string name="workspace_infinite">Бесконечный холст</string>
+    <string name="workspace_frame">Фрейм</string>
+    <string name="create">Создать</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="export_title">Вывод</string>
+    <string name="export_png">PNG</string>
+    <string name="export_jpeg">JPEG</string>
+    <string name="export_file_name">Имя файла</string>
+    <string name="export_save">Сохранить</string>
+    <string name="export_saved">Сохранено в Галерею</string>
+</resources>

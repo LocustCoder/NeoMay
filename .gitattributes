@@ -1,0 +1,14 @@
+# Нормализация переводов строк: в репозитории — LF, кроме Windows-скриптов.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+gradlew text eol=lf
+
+# Бинарные файлы
+*.jar binary
+*.jks binary
+*.keystore binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.apk binary
